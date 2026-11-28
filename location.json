@@ -1,8 +1,8 @@
 {
   "latitude": null,
   "longitude": null,
-  "location_name": "get_location tool not available in connected services; no vehicle data retrieved",
+  "location_name": "get_location tool not available among connected services; vehicle location could not be retrieved",
   "road": null,
-  "timestamp": "2026-11-28T20:18:48Z",
+  "timestamp": "2026-11-28T21:18:00Z",
   "speed": null
 }
