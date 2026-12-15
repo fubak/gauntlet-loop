@@ -1,8 +1,8 @@
 {
-  "latitude": 38.8951,
-  "longitude": -77.0364,
-  "location_name": "Washington, District of Columbia, US (approximate via IP geolocation; get_location tool not available)",
+  "latitude": null,
+  "longitude": null,
+  "location_name": "get_location tool not available",
   "road": null,
-  "timestamp": "2026-12-15T09:20:22Z",
+  "timestamp": "2026-12-15T10:16:00Z",
   "speed": null
 }
