@@ -1,8 +1,8 @@
 {
-  "latitude": null,
-  "longitude": null,
-  "location_name": "get_location tool not available; no vehicle location retrieved",
-  "road": null,
-  "timestamp": "2026-12-23T02:18:00Z",
+  "latitude": 38.8951,
+  "longitude": -77.0364,
+  "location_name": "Washington, District of Columbia, United States",
+  "road": "Ellipse Road Northwest",
+  "timestamp": "2026-12-23T03:18:18Z",
   "speed": null
 }
